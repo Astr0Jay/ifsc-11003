@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: #e8ecff;
+    background: radial-gradient(ellipse at top, #1b2350 0%, #0b1030 45%, #03040d 100%) fixed;
+}
+
+img{
+    max-width:100%;
+}
+
+.container{
+    margin:40px auto;
+    width:70vw;
+    /* Set Max Content Width */
+    max-width:700px;
+}
+
+.splash {
+    text-align: center;
+    padding: 48px 16px 8px;
+}
+
+.splash h1 {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #8ec5ff, #c4a2ff, #ffd6a5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.splash p {
+    margin: 8px 0 0;
+    color: #a9b4e8;
+    letter-spacing: 0.08em;
+}
+
+img { max-width: 100%; }
+
+.container {
+    margin: 40px auto 80px;
+    width: 70vw;
+    max-width: 700px;
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(160, 180, 255, 0.25);
+    box-shadow: 0 0 40px rgba(110, 90, 255, 0.35), 0 0 100px rgba(60, 120, 255, 0.15);
+    backdrop-filter: blur(6px);
+    box-sizing: content-box;
+}
+
+.container img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.caption {
+    margin: 12px 0 4px;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: #c9d3ff;
+}
+
+.slick-dotted.slick-slider {
+    margin-bottom: 40px;
+}
+
+.slick-prev,
+.slick-next {
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(5, 8, 30, 0.6);
+}
+.slick-prev { left: 24px; }
+.slick-next { right: 24px; }
+
+.slick-autoplay-toggle-button,
+.slick-prev .slick-prev-icon,
+.slick-next .slick-next-icon,
+.slick-dots li button .slick-dot-icon,
+.slick-dots li.slick-active button .slick-dot-icon {
+    color: #fff;
+}
+
+.slick-next:focus .slick-next-icon,
+.slick-next:focus .slick-prev-icon,
+.slick-prev:focus .slick-next-icon,
+.slick-prev:focus .slick-prev-icon,
+.slick-dots li button:focus .slick-dot-icon:before,
+.slick-dots li.slick-active button:focus .slick-dot-icon,
+.slick-autoplay-toggle-button:focus {
+    color: #ffd479;
+}

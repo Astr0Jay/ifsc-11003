@@ -1,5 +1,3 @@
-<!-- This code should be saved in a file name index.html in the css-demo directory in your repository-->
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -12,6 +10,8 @@
 
   <!-- Style Sheet -->
   <link href="assets/css/style.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -19,7 +19,7 @@
   <header class="primary">
     <h1><a href="index.html">Building the Modern Web</a></h1>
     <p class="subtitle">HTML5, CSS, JavaScript Fundamentals</p>
-    <nav class="primary container" aria-label="Primary">
+    <nav class="primary" aria-label="Primary">
       <ul>
         <li><a href="#">Link 1</a></li>
         <li><a href="#">Link 2</a></li>
@@ -28,7 +28,7 @@
     </nav>
   </header>
 
-  <!-- Main landmark gives you a clean selector target for weeks 6–9 -->
+  <!-- Main landmark gives you a clean selector target for weeks 6-9 -->
   <main id="main-content" class="container">
 
     <section id="content">
@@ -37,6 +37,49 @@
         Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta laudantium laboriosam veritatis optio adipisci consectetur. Aliquid omnis odit rem, neque accusantium obcaecati debitis laudantium repellendus temporibus assumenda aperiam provident ex officia suscipit voluptatum, aspernatur adipisci hic, dicta unde? Incidunt velit maiores repellendus, quos fugiat amet ducimus reiciendis cum ratione expedita at ex eos. Architecto consectetur numquam iure dolore earum quo inventore quam facere praesentium amet quae, modi hic atque voluptatibus, aut sed aperiam ipsam accusantium.
       </p>
     </section>
+
+    <section id="resources" aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Web Basics at a Glance</h2>
+
+      <p>
+        Every page you build uses three core languages. Use <strong>HTML</strong> for structure,
+        <em>CSS</em> for presentation, and <abbr title="JavaScript">JS</abbr> for behavior.
+        A simple rule looks like <code>p { color: navy; }</code>, and you can reload the page
+        with <kbd>Ctrl</kbd> + <kbd>R</kbd> to <mark>see your changes</mark>.
+      </p>
+
+      <blockquote>
+        <p>The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.</p>
+        <cite>Tim Berners-Lee</cite>
+      </blockquote>
+
+      <table>
+        <caption>Core Web Technologies</caption>
+        <thead>
+          <tr>
+            <th scope="col">Language</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Difficulty</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">HTML</th>
+            <td>Structure and content</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <th scope="row">CSS</th>
+            <td>Layout and styling</td>
+            <td>Beginner to Intermediate</td>
+          </tr>
+          <tr>
+            <th scope="row">JavaScript</th>
+            <td>Interactivity</td>
+            <td>Intermediate</td>
+          </tr>
+        </tbody>
+      </table>
 
     <section id="blog" aria-labelledby="recent-posts">
       <h2 id="recent-posts">Recent Posts</h2>
@@ -104,6 +147,58 @@ Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea placeat porro esse 
         </footer>
       </article>
 
+    </section>
+
+    <h3>Frequently Asked Questions</h3>
+      <details>
+        <summary>Do I need to memorize every HTML tag?</summary>
+        <p>No. Learn the common ones first and look up the rest as you need them.</p>
+      </details>
+      <details>
+        <summary>Why use CSS variables?</summary>
+        <p>They let you change a color or spacing value in one place and update the whole site.</p>
+      </details>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Send a message</legend>
+
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="js">JavaScript</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <div class="form-row form-inline">
+            <input type="checkbox" id="newsletter" name="newsletter" />
+            <label for="newsletter">Sign me up for the newsletter</label>
+          </div>
+
+          <button type="submit">Send</button>
+        </fieldset>
+      </form>
     </section>
 
   </main>
