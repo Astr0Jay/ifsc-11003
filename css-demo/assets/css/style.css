@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+main {
+  background-color: #dbcfad;
+}
+
 body {
   margin: 0;
   font-family: "Oxanium", sans-serif;
@@ -11,6 +15,7 @@ body {
   line-height: 1.5;
   color: #2b2b2b;
   background-color: #f6f4ef;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 40' width='80' height='40'%3E%3Cpath fill='%232d4a3e' fill-opacity='0.71' d='M0 40a19.96 19.96 0 0 1 5.9-14.11 20.17 20.17 0 0 1 19.44-5.2A20 20 0 0 1 20.2 40H0zM65.32.75A20.02 20.02 0 0 1 40.8 25.26 20.02 20.02 0 0 1 65.32.76zM.07 0h20.1l-.08.07A20.02 20.02 0 0 1 .75 5.25 20.08 20.08 0 0 1 .07 0zm1.94 40h2.53l4.26-4.24v-9.78A17.96 17.96 0 0 0 2 40zm5.38 0h9.8a17.98 17.98 0 0 0 6.67-16.42L7.4 40zm3.43-15.42v9.17l11.62-11.59c-3.97-.5-8.08.3-11.62 2.42zm32.86-.78A18 18 0 0 0 63.85 3.63L43.68 23.8zm7.2-19.17v9.15L62.43 2.22c-3.96-.5-8.05.3-11.57 2.4zm-3.49 2.72c-4.1 4.1-5.81 9.69-5.13 15.03l6.61-6.6V6.02c-.51.41-1 .85-1.48 1.33zM17.18 0H7.42L3.64 3.78A18 18 0 0 0 17.18 0zM2.08 0c-.01.8.04 1.58.14 2.37L4.59 0H2.07z'%3E%3C/path%3E%3C/svg%3E");
 }
 
 img {
@@ -66,8 +71,9 @@ header.primary {
   padding: 30px 20px 20px;
   text-align: center;
   color: #ffffff;
-  background-color: #2d4a3e;
   border-bottom: 5px solid #e07a3f;
+  background-color: #2d4a3e;
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M9 0h2v20H9V0zm25.134.84l1.732 1-10 17.32-1.732-1 10-17.32zm-20 20l1.732 1-10 17.32-1.732-1 10-17.32zM58.16 4.134l1 1.732-17.32 10-1-1.732 17.32-10zm-40 40l1 1.732-17.32 10-1-1.732 17.32-10zM80 9v2H60V9h20zM20 69v2H0v-2h20zm79.32-55l-1 1.732-17.32-10L82 4l17.32 10zm-80 80l-1 1.732-17.32-10L2 84l17.32 10zm96.546-75.84l-1.732 1-10-17.32 1.732-1 10 17.32zm-100 100l-1.732 1-10-17.32 1.732-1 10 17.32zM38.16 24.134l1 1.732-17.32 10-1-1.732 17.32-10zM60 29v2H40v-2h20zm19.32 5l-1 1.732-17.32-10L62 24l17.32 10zm16.546 4.16l-1.732 1-10-17.32 1.732-1 10 17.32zM111 40h-2V20h2v20zm3.134.84l1.732 1-10 17.32-1.732-1 10-17.32zM40 49v2H20v-2h20zm19.32 5l-1 1.732-17.32-10L42 44l17.32 10zm16.546 4.16l-1.732 1-10-17.32 1.732-1 10 17.32zM91 60h-2V40h2v20zm3.134.84l1.732 1-10 17.32-1.732-1 10-17.32zm24.026 3.294l1 1.732-17.32 10-1-1.732 17.32-10zM39.32 74l-1 1.732-17.32-10L22 64l17.32 10zm16.546 4.16l-1.732 1-10-17.32 1.732-1 10 17.32zM71 80h-2V60h2v20zm3.134.84l1.732 1-10 17.32-1.732-1 10-17.32zm24.026 3.294l1 1.732-17.32 10-1-1.732 17.32-10zM120 89v2h-20v-2h20zm-84.134 9.16l-1.732 1-10-17.32 1.732-1 10 17.32zM51 100h-2V80h2v20zm3.134.84l1.732 1-10 17.32-1.732-1 10-17.32zm24.026 3.294l1 1.732-17.32 10-1-1.732 17.32-10zM100 109v2H80v-2h20zm19.32 5l-1 1.732-17.32-10 1-1.732 17.32 10zM31 120h-2v-20h2v20z' fill='%236a897c' fill-opacity='0.71' fill-rule='evenodd'/%3E%3C/svg%3E");
 }
 
 header.primary h1 {
@@ -126,7 +132,7 @@ main h2 {
 
 #blog {
   padding-top: 20px;
-  border-top: 1px solid #d9d9d9;
+  border-top: 1px solid #b6ac8f;
 }
 
 #blog > h2 {
@@ -147,7 +153,7 @@ article.post {
   display: flex;
   flex-direction: column;
   padding: 16px;
-  background-color: #ffffff;
+  background-color: #ad8f00;
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
@@ -199,7 +205,7 @@ article.post p {
   padding-top: 8px;
   font-size: 0.8rem;
   color: #6b6b6b;
-  border-top: 1px solid #d9d9d9;
+  border-top: 1px solid #b6ac8f;
 }
 
 #resources,
@@ -217,8 +223,8 @@ kbd {
 }
 
 kbd {
-  border: 1px solid #d9d9d9;
-  box-shadow: 0 1px 0 #d9d9d9;
+  border: 1px solid #b6ac8f;
+  box-shadow: 0 1px 0 #b6ac8f;
 }
 
 mark {
@@ -233,7 +239,7 @@ abbr[title] {
 blockquote {
   margin: 30px 0;
   padding: 16px 24px;
-  background-color: #ffffff;
+  background-color: #dbcfad;
   border-left: 6px solid #e07a3f;
   border-radius: 0 8px 8px 0;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
@@ -260,7 +266,7 @@ table {
   width: 100%;
   margin: 30px 0;
   border-collapse: collapse;
-  background-color: #ffffff;
+  background-color: #dbcfad;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
@@ -275,7 +281,7 @@ th,
 td {
   padding: 10px 12px;
   text-align: left;
-  border: 1px solid #d9d9d9;
+  border: 1px solid #b6ac8f;
 }
 
 thead th {
@@ -294,8 +300,8 @@ tbody tr:hover {
 details {
   margin-bottom: 10px;
   padding: 10px 16px;
-  background-color: #ffffff;
-  border: 1px solid #d9d9d9;
+  background-color: #dbcfad;
+  border: 1px solid #b6ac8f;
   border-radius: 8px;
 }
 
@@ -319,8 +325,8 @@ details p {
 
 fieldset {
   padding: 20px;
-  background-color: #ffffff;
-  border: 1px solid #d9d9d9;
+  background-color: #dbcfad;
+  border: 1px solid #b6ac8f;
   border-radius: 8px;
 }
 
@@ -354,7 +360,7 @@ textarea {
   padding: 8px 10px;
   font-family: inherit;
   font-size: 1rem;
-  border: 2px solid #d9d9d9;
+  border: 2px solid #b6ac8f;
   border-radius: 8px;
 }
 
@@ -401,7 +407,7 @@ button:active {
 
 aside[aria-label="Sidebar"] {
   padding: 10px 0;
-  color: #ffffff;
+  color: #dbcfad;
   background-color: #1a2e25;
 }
 
@@ -423,7 +429,7 @@ article.widget p {
 }
 
 article.widget a {
-  color: #ffffff;
+  color: #dbcfad;
 }
 
 article.widget a:hover,
